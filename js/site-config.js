@@ -18,19 +18,15 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "benji",
-      "本纪"
-    ],
-    [
       "juan",
       "卷"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 227 篇目录",
+  "catalogTitle": "共 249 篇目录",
   "readerTabLabel": "篇",
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 227,
+  "totalChapters": 249,
   "totalVolumes": 80,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "删并宋齐梁陈四书为通史体。",
